@@ -1,0 +1,21 @@
+{
+  "name": "kth-largest-element-finder",
+  "version": "1.0.0",
+  "description": "Efficient Kth Largest Element Finder using Quickselect algorithm",
+  "main": "problem-item-1.js",
+  "scripts": {
+    "start": "node problem-item-1.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "algorithm",
+    "quickselect",
+    "kth-largest",
+    "array"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
